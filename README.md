@@ -53,7 +53,7 @@ Click Run All for the [`pytorch-cat-vs-dog.ipynb`](https://github.com/ihamdi/Dog
 Afterwards, the program will run, giving a summary after each epoch as well as a graph of the training and validation losses and accuracies.
 
 ## Results:
-Densenet121 seems to be quite powerful for this task. Even with 20% dropout, the model accuracy passes 90% by the 3rd epoch and starts overfitting.
+Densenet121 seems to be quite powerful for this task. In the run saved in the notebook (23% dropout, 5 epochs), validation accuracy reaches 93.0% and accuracy on the held-out test set is 92.3%.
 
 Training Loss & Accuracy             |  Validation Loss & Accuracy
 :-------------------------:|:-------------------------:
